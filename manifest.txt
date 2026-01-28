@@ -1,0 +1,15 @@
+Project Name: QR Code Generator
+Company: Biox Systems
+
+Requirements:
+- Python 3.x
+- qrcode library
+- Pillow library
+
+Files Included:
+- qr_generator.py
+- manifest.txt
+
+Description:
+This application generates a QR code from a user-provided URL
+and saves it as an image file.
